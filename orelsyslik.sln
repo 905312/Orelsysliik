@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "orelsyslik", "orelsyslik.csproj", "{E432AD28-C948-43C6-8908-EA613036F9AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E432AD28-C948-43C6-8908-EA613036F9AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E432AD28-C948-43C6-8908-EA613036F9AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E432AD28-C948-43C6-8908-EA613036F9AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E432AD28-C948-43C6-8908-EA613036F9AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {35E489AB-4C55-4A32-BEB2-2104F4EBE2C6}
+	EndGlobalSection
+EndGlobal

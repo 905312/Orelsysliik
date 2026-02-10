@@ -1,0 +1,54 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:orelsyslik.ViewModels"
+        xmlns:lc="using:LiveChartsCore.SkiaSharpView.Avalonia"
+        x:Class="orelsyslik.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="Модель Хищник-Жертва (Орёл-Суслик)"
+        Width="1200" Height="850">
+
+    <Grid RowDefinitions="Auto,*,Auto,*" Margin="12">
+        
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="8" Margin="0,0,0,12">
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="α:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding Alpha}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="β:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding Beta}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="γ:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding Gamma}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="δ:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding Delta}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="x₀:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding X0}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="y₀:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding Y0}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="h:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding StepH}" Width="90"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" Spacing="6">
+                <TextBlock Text="t max:" VerticalAlignment="Center"/>
+                <TextBox Text="{Binding TMax}" Width="90"/>
+            </StackPanel>
+            <Button Content="Запустить" Command="{Binding RunSimulationCommand}" Margin="12,0,0,0"/>
+        </StackPanel>
+
+        <TextBlock Grid.Row="1" Text="Динамика популяций во времени" FontSize="16" Margin="0,0,0,8"/>
+        <lc:CartesianChart Grid.Row="1" Series="{Binding TimeSeries}" Margin="0,30,0,0"/>
+
+        <TextBlock Grid.Row="2" Text="Фазовый портрет (y от x)" FontSize="16" Margin="0,20,0,8"/>
+        <lc:CartesianChart Grid.Row="3" Series="{Binding PhaseSeries}"/>
+    </Grid>
+</Window>
